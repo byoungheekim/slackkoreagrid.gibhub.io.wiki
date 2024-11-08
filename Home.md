@@ -1,1 +1,1 @@
-Welcome to the slackkoreagrid.gibhub.io wiki!
+Ultimate Slack Enterprise Grid Bible
