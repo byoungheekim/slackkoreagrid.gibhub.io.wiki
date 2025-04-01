@@ -6,7 +6,7 @@ Enterprise Grid 사용시 SAML 기반 SSO 연동은 필수 입니다. Grid 에�
 
 본 페이지에서는 Azure (Enter ID) / Okta / 구글 SAML SSO 에 대한 설정 가이드를 제공합니다.
 
-IDP 설정 방법
+## IDP 설정 방법
 IDP 	설정 방법 (공식문서) 
 구글	https://support.google.com/a/answer/6357481?hl=en
 Okta	https://help.okta.com/en-us/content/topics/provisioning/slack/slck-integrate-slack.htm
@@ -15,7 +15,7 @@ Azure(Entra ID)	https://learn.microsoft.com/ko-kr/entra/identity/saas-apps/slack
 
 Slack Help : https://slack.com/intl/ko-kr/help/articles/203772216-SAML-Single-Sign-On
 
-필요 권한
+## 필요 권한
 조직 소유자 이상
 
 아래 Tutorial 은 참고 자료로만 사용하여 주십시요. (설정전 IDP 벤더와 더블 체크 필수)
